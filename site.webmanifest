@@ -1,0 +1,22 @@
+{
+  "name": "Nex Tweaks — Rob Run Cheats",
+  "short_name": "Nex Tweaks",
+  "description": "Premium Rob Run cheats for PC: aimbot, ESP, radar. Buy a key in Discord.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0A1020",
+  "theme_color": "#0A1020",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/img/dAIpQkpShidr.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
